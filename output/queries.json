@@ -1,0 +1,857 @@
+[
+    {
+        "query_id": "Q001",
+        "query": "What are the main functionalities specified for the Registration module in the CCTNS?",
+        "source_document": "DOC001"
+    },
+    {
+        "query_id": "Q002",
+        "query": "How does the Investigation module improve efficiency in police operations?",
+        "source_document": "DOC001"
+    },
+    {
+        "query_id": "Q003",
+        "query": "What non-functional requirements are essential for user acceptance of the application?",
+        "source_document": "DOC001"
+    },
+    {
+        "query_id": "Q004",
+        "query": "Which functionalities are included in the Prosecution module of the CCTNS?",
+        "source_document": "DOC001"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What is the purpose of the Citizen Interface module in the CCTNS?",
+        "source_document": "DOC001"
+    },
+    {
+        "query_id": "Q006",
+        "query": "How does the Audit Module ensure the integrity of audit trails in the CCTNS?",
+        "source_document": "DOC001"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What are the accessibility features specified for user interfaces in the application?",
+        "source_document": "DOC001"
+    },
+    {
+        "query_id": "Q008",
+        "query": "Describe the data security measures mentioned for the system's design.",
+        "source_document": "DOC001"
+    },
+    {
+        "query_id": "Q009",
+        "query": "What is the expected performance for search functionalities in the CCTNS?",
+        "source_document": "DOC001"
+    },
+    {
+        "query_id": "Q010",
+        "query": "What scalability considerations are highlighted for the CCTNS?",
+        "source_document": "DOC001"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What are the core functionalities of GAMMA-J's Web Store?",
+        "source_document": "DOC002"
+    },
+    {
+        "query_id": "Q002",
+        "query": "What features are prioritized in the product management section of the Web Store?",
+        "source_document": "DOC002"
+    },
+    {
+        "query_id": "Q003",
+        "query": "What are the performance requirements for the Web Store?",
+        "source_document": "DOC002"
+    },
+    {
+        "query_id": "Q004",
+        "query": "What external interfaces are utilized by the Web Store system?",
+        "source_document": "DOC002"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What security requirements are stipulated for customer data in the Web Store?",
+        "source_document": "DOC002"
+    },
+    {
+        "query_id": "Q006",
+        "query": "How will the system maintain high availability?",
+        "source_document": "DOC002"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What happens if the customer order information is incorrect during checkout?",
+        "source_document": "DOC002"
+    },
+    {
+        "query_id": "Q008",
+        "query": "What assumptions are made regarding the delivery of the hardware system for the Web Store?",
+        "source_document": "DOC002"
+    },
+    {
+        "query_id": "Q009",
+        "query": "How will customer profiles be managed in the Web Store?",
+        "source_document": "DOC002"
+    },
+    {
+        "query_id": "Q010",
+        "query": "What user documentation will be provided with the Web Store system?",
+        "source_document": "DOC002"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What are the primary users of the Gemini system and their responsibilities?",
+        "source_document": "DOC003"
+    },
+    {
+        "query_id": "Q002",
+        "query": "What access modes does the Gemini system support during operation?",
+        "source_document": "DOC003"
+    },
+    {
+        "query_id": "Q003",
+        "query": "How does the Gemini system ensure the integrity of the data being collected?",
+        "source_document": "DOC003"
+    },
+    {
+        "query_id": "Q004",
+        "query": "What are the operational levels of the Gemini system and their purposes?",
+        "source_document": "DOC003"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What precautions are in place for remote operations of the Gemini system?",
+        "source_document": "DOC003"
+    },
+    {
+        "query_id": "Q006",
+        "query": "What requirements exist for observing commands issued in the Gemini system?",
+        "source_document": "DOC003"
+    },
+    {
+        "query_id": "Q007",
+        "query": "Describe the privileges of observing astronomers regarding telescope control.",
+        "source_document": "DOC003"
+    },
+    {
+        "query_id": "Q008",
+        "query": "What criteria are considered for the design of the Gemini software?",
+        "source_document": "DOC003"
+    },
+    {
+        "query_id": "Q009",
+        "query": "What constraints affect the Gemini system's software development and operation?",
+        "source_document": "DOC003"
+    },
+    {
+        "query_id": "Q010",
+        "query": "How does the Gemini system handle error conditions and recovery procedures?",
+        "source_document": "DOC003"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What is the purpose of the Software Requirements Specification for THEMAS?",
+        "source_document": "DOC004"
+    },
+    {
+        "query_id": "Q002",
+        "query": "Who is the intended audience for the document?",
+        "source_document": "DOC004"
+    },
+    {
+        "query_id": "Q003",
+        "query": "What type of assumptions are made regarding the operation of the THEMAS system?",
+        "source_document": "DOC004"
+    },
+    {
+        "query_id": "Q004",
+        "query": "What are the main functionalities of the THEMAS system?",
+        "source_document": "DOC004"
+    },
+    {
+        "query_id": "Q005",
+        "query": "How does the system determine if the temperature value exceeds the defined limits?",
+        "source_document": "DOC004"
+    },
+    {
+        "query_id": "Q006",
+        "query": "What are the general constraints for the THEMAS system?",
+        "source_document": "DOC004"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What processes are involved in updating the thermostat settings?",
+        "source_document": "DOC004"
+    },
+    {
+        "query_id": "Q008",
+        "query": "What is meant by the term 'trigger value' in the context of THEMAS?",
+        "source_document": "DOC004"
+    },
+    {
+        "query_id": "Q009",
+        "query": "Describe the alarm conditions that THEMAS must monitor.",
+        "source_document": "DOC004"
+    },
+    {
+        "query_id": "Q010",
+        "query": "What section outlines the requirements for initializing operational parameters?",
+        "source_document": "DOC004"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What are the functional capabilities included in the XML Services (XS) functional area?",
+        "source_document": "DOC005"
+    },
+    {
+        "query_id": "Q002",
+        "query": "What verification requirements are identified in the Software Requirements Specification (SRS)?",
+        "source_document": "DOC005"
+    },
+    {
+        "query_id": "Q003",
+        "query": "What are the data management functions provided by XML Services in the DII COE?",
+        "source_document": "DOC005"
+    },
+    {
+        "query_id": "Q004",
+        "query": "What modes of operation does the XML Services (XS) need to support?",
+        "source_document": "DOC005"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What is the role of producers in the Information Resource Submission process?",
+        "source_document": "DOC005"
+    },
+    {
+        "query_id": "Q006",
+        "query": "How does the XS support different types of users?",
+        "source_document": "DOC005"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What are the environmental requirements for running the XS software?",
+        "source_document": "DOC005"
+    },
+    {
+        "query_id": "Q008",
+        "query": "What are the capabilities for viewing XML tags in the XS registry?",
+        "source_document": "DOC005"
+    },
+    {
+        "query_id": "Q009",
+        "query": "What standards must the software comply with according to the SRS?",
+        "source_document": "DOC005"
+    },
+    {
+        "query_id": "Q010",
+        "query": "What methods are used to qualify software under the COE software requirements?",
+        "source_document": "DOC005"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What are the main functionalities provided by the Tactical Control System (TCS)?",
+        "source_document": "DOC006"
+    },
+    {
+        "query_id": "Q002",
+        "query": "What software architecture requirements does the TCS need to comply with?",
+        "source_document": "DOC006"
+    },
+    {
+        "query_id": "Q003",
+        "query": "How does the TCS ensure interoperability with existing military systems?",
+        "source_document": "DOC006"
+    },
+    {
+        "query_id": "Q004",
+        "query": "What are the specified levels of UAV interaction supported by the TCS?",
+        "source_document": "DOC006"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What training capabilities are established for the TCS operators?",
+        "source_document": "DOC006"
+    },
+    {
+        "query_id": "Q006",
+        "query": "What hardware resource utilization requirements are set for the TCS?",
+        "source_document": "DOC006"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What safety requirements must the TCS comply with?",
+        "source_document": "DOC006"
+    },
+    {
+        "query_id": "Q008",
+        "query": "How does the TCS manage data and telemetry from the UAV?",
+        "source_document": "DOC006"
+    },
+    {
+        "query_id": "Q009",
+        "query": "What human-computer interface (HCI) requirements are specified for the TCS?",
+        "source_document": "DOC006"
+    },
+    {
+        "query_id": "Q010",
+        "query": "What specific compliance standards must be met regarding software developed for the TCS?",
+        "source_document": "DOC006"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What is the purpose of the Qheadache software?",
+        "source_document": "DOC007"
+    },
+    {
+        "query_id": "Q002",
+        "query": "Who is the intended audience for the Qheadache product?",
+        "source_document": "DOC007"
+    },
+    {
+        "query_id": "Q003",
+        "query": "What are the minimum hardware requirements for the Qheadache software?",
+        "source_document": "DOC007"
+    },
+    {
+        "query_id": "Q004",
+        "query": "Describe the user interface features of the Qheadache application.",
+        "source_document": "DOC007"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What functionalities does the Qheadache game provide for users?",
+        "source_document": "DOC007"
+    },
+    {
+        "query_id": "Q006",
+        "query": "How does a user interact with the game interface in Qheadache?",
+        "source_document": "DOC007"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What are the requirements for the input devices used in Qheadache?",
+        "source_document": "DOC007"
+    },
+    {
+        "query_id": "Q008",
+        "query": "What processing occurs during the undo action in the Qheadache game?",
+        "source_document": "DOC007"
+    },
+    {
+        "query_id": "Q009",
+        "query": "What statistics does the Qheadache software track during gameplay?",
+        "source_document": "DOC007"
+    },
+    {
+        "query_id": "Q010",
+        "query": "What happens when a user selects 'Exit' from the menu in Qheadache?",
+        "source_document": "DOC007"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What primary technologies will be used for the Voucher Management System development?",
+        "source_document": "DOC008"
+    },
+    {
+        "query_id": "Q002",
+        "query": "How will the system ensure user-friendliness in its design?",
+        "source_document": "DOC008"
+    },
+    {
+        "query_id": "Q003",
+        "query": "What types of access control measures are planned for the system?",
+        "source_document": "DOC008"
+    },
+    {
+        "query_id": "Q004",
+        "query": "How will claims processing and entry be validated within the system?",
+        "source_document": "DOC008"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What features are included in the security and user privilege settings of the system?",
+        "source_document": "DOC008"
+    },
+    {
+        "query_id": "Q006",
+        "query": "What reporting capabilities does the system provide for managing claims?",
+        "source_document": "DOC008"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What is the purpose of the Modular design approach in the Voucher Management System?",
+        "source_document": "DOC008"
+    },
+    {
+        "query_id": "Q008",
+        "query": "How does the system handle duplication in distributor and salesman information?",
+        "source_document": "DOC008"
+    },
+    {
+        "query_id": "Q009",
+        "query": "How will the system manage claims submitted by Voucher Service Providers (VSP)?",
+        "source_document": "DOC008"
+    },
+    {
+        "query_id": "Q010",
+        "query": "What types of feedback will the system collect from clients, and how?",
+        "source_document": "DOC008"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What are the key functionalities that systems for Outbreak Management (OM) must support?",
+        "source_document": "DOC009"
+    },
+    {
+        "query_id": "Q002",
+        "query": "How should data collected during an outbreak be structured according to the requirements?",
+        "source_document": "DOC009"
+    },
+    {
+        "query_id": "Q003",
+        "query": "What security measures must systems supporting OM implement to protect data?",
+        "source_document": "DOC009"
+    },
+    {
+        "query_id": "Q004",
+        "query": "Which types of data are necessary for effective case investigations in an OM system?",
+        "source_document": "DOC009"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What guidelines must be followed for system integration and data exchange in OM systems?",
+        "source_document": "DOC009"
+    },
+    {
+        "query_id": "Q006",
+        "query": "What are the operational requirements for systems supporting Outbreak Management?",
+        "source_document": "DOC009"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What types of data should be captured during the monitoring and follow-up of exposed individuals?",
+        "source_document": "DOC009"
+    },
+    {
+        "query_id": "Q008",
+        "query": "How do systems for OM handle laboratory specimens and results?",
+        "source_document": "DOC009"
+    },
+    {
+        "query_id": "Q009",
+        "query": "What are the requirements for data requirements related to travel history in OM systems?",
+        "source_document": "DOC009"
+    },
+    {
+        "query_id": "Q010",
+        "query": "How must systems supporting OM manage case definitions as they evolve over time?",
+        "source_document": "DOC009"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What type of communications does the EIRENE System Requirements Specification define?",
+        "source_document": "DOC010"
+    },
+    {
+        "query_id": "Q002",
+        "query": "What are the mandatory requirements for the railway GSM network?",
+        "source_document": "DOC010"
+    },
+    {
+        "query_id": "Q003",
+        "query": "What is the purpose of direct mode in the railway communication system?",
+        "source_document": "DOC010"
+    },
+    {
+        "query_id": "Q004",
+        "query": "What functional features are specified for the Cab radio in the EIRENE requirements?",
+        "source_document": "DOC010"
+    },
+    {
+        "query_id": "Q005",
+        "query": "How is the EIRENE numbering plan structured for functional and emergency calls?",
+        "source_document": "DOC010"
+    },
+    {
+        "query_id": "Q006",
+        "query": "What requirements exist for the environmental conditions of EIRENE mobile equipment?",
+        "source_document": "DOC010"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What are the emergency call functionalities specified in the EIRENE system?",
+        "source_document": "DOC010"
+    },
+    {
+        "query_id": "Q008",
+        "query": "What interoperability provisions are included for EIRENE mobile communications?",
+        "source_document": "DOC010"
+    },
+    {
+        "query_id": "Q009",
+        "query": "What are the specifications related to battery requirements for the EIRENE mobile equipment?",
+        "source_document": "DOC010"
+    },
+    {
+        "query_id": "Q010",
+        "query": "How is location-dependent addressing implemented within the EIRENE system?",
+        "source_document": "DOC010"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What is the primary purpose of the Get Real website?",
+        "source_document": "DOC011"
+    },
+    {
+        "query_id": "Q002",
+        "query": "Who is the intended audience for the Get Real project's documentation?",
+        "source_document": "DOC011"
+    },
+    {
+        "query_id": "Q003",
+        "query": "What major features will be included in the new version of the Get Real website?",
+        "source_document": "DOC011"
+    },
+    {
+        "query_id": "Q004",
+        "query": "What design changes are suggested based on feedback from users of version 1 of the website?",
+        "source_document": "DOC011"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What are the constraints related to the website's functionality?",
+        "source_document": "DOC011"
+    },
+    {
+        "query_id": "Q006",
+        "query": "What information is required for the user documentation of the Get Real site?",
+        "source_document": "DOC011"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What are the nonfunctional performance requirements for the Get Real site?",
+        "source_document": "DOC011"
+    },
+    {
+        "query_id": "Q008",
+        "query": "What external resources does the Get Real website utilize for student engagement?",
+        "source_document": "DOC011"
+    },
+    {
+        "query_id": "Q009",
+        "query": "How will the Get Real website address user security requirements?",
+        "source_document": "DOC011"
+    },
+    {
+        "query_id": "Q010",
+        "query": "What user classes have been identified for the Get Real site?",
+        "source_document": "DOC011"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What kind of communication devices are described in the functional requirements for EIRENE?",
+        "source_document": "DOC012"
+    },
+    {
+        "query_id": "Q002",
+        "query": "What are the different modes of operation that the Cab radio can support?",
+        "source_document": "DOC012"
+    },
+    {
+        "query_id": "Q003",
+        "query": "How does the EIRENE system handle Railway emergency calls?",
+        "source_document": "DOC012"
+    },
+    {
+        "query_id": "Q004",
+        "query": "What are the requirements for the display functions on EIRENE radios?",
+        "source_document": "DOC012"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What mechanisms are in place for ensuring call privacy in the EIRENE system?",
+        "source_document": "DOC012"
+    },
+    {
+        "query_id": "Q006",
+        "query": "Can the operational radios be used for text messages? If so, what are the key specifications?",
+        "source_document": "DOC012"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What defines the 'Functional addressing' scheme in the context of EIRENE?",
+        "source_document": "DOC012"
+    },
+    {
+        "query_id": "Q008",
+        "query": "What are the data transmission rates specified for the EIRENE system?",
+        "source_document": "DOC012"
+    },
+    {
+        "query_id": "Q009",
+        "query": "What safety devices are mentioned for the driver safety interface in EIRENE?",
+        "source_document": "DOC012"
+    },
+    {
+        "query_id": "Q010",
+        "query": "What responsibilities do different controllers have in train operations according to the specification?",
+        "source_document": "DOC012"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What does the document say about mandatory requirements in the ETCS?",
+        "source_document": "DOC013"
+    },
+    {
+        "query_id": "Q002",
+        "query": "How does the ETCS handle operational transitions?",
+        "source_document": "DOC013"
+    },
+    {
+        "query_id": "Q003",
+        "query": "What are the functions available for train data entry according to the document?",
+        "source_document": "DOC013"
+    },
+    {
+        "query_id": "Q004",
+        "query": "Which levels of ETCS application are defined in the document?",
+        "source_document": "DOC013"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What does the ETCS implement to ensure compatibility with existing national systems?",
+        "source_document": "DOC013"
+    },
+    {
+        "query_id": "Q006",
+        "query": "What are the requirements for train supervision during Shunting operations?",
+        "source_document": "DOC013"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What information is recorded onboard as per the ETCS specification?",
+        "source_document": "DOC013"
+    },
+    {
+        "query_id": "Q008",
+        "query": "What are the roles of driver acknowledgments during operational transitions?",
+        "source_document": "DOC013"
+    },
+    {
+        "query_id": "Q009",
+        "query": "How does the document define the term 'movement authority'?",
+        "source_document": "DOC013"
+    },
+    {
+        "query_id": "Q010",
+        "query": "What are the procedures for handling transmission failures in ETCS?",
+        "source_document": "DOC013"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What is the purpose of KeePass Password Safe?",
+        "source_document": "DOC014"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What are the main functionalities of the software infrastructure for CDN peering?",
+        "source_document": "DOC015"
+    },
+    {
+        "query_id": "Q002",
+        "query": "How does the peering process between CDNs get initiated according to the specification?",
+        "source_document": "DOC015"
+    },
+    {
+        "query_id": "Q003",
+        "query": "What are the roles of Mediators and Policy Repositories in the CDN peering framework?",
+        "source_document": "DOC015"
+    },
+    {
+        "query_id": "Q004",
+        "query": "What are the user requirements identified for the CDN peering system?",
+        "source_document": "DOC015"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What types of policies must be adhered to in a CDN peering arrangement?",
+        "source_document": "DOC015"
+    },
+    {
+        "query_id": "Q006",
+        "query": "What are the assumptions and dependencies related to the development of this CDN peering system?",
+        "source_document": "DOC015"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What operational management functions are necessary once a peering arrangement is established?",
+        "source_document": "DOC015"
+    },
+    {
+        "query_id": "Q008",
+        "query": "Which technologies will the CDN peering system leverage according to the document?",
+        "source_document": "DOC015"
+    },
+    {
+        "query_id": "Q009",
+        "query": "What is meant by 'negotiated relationships' in the context of CDN peering?",
+        "source_document": "DOC015"
+    },
+    {
+        "query_id": "Q010",
+        "query": "What steps must be taken for resource discovery in the CDN peering process?",
+        "source_document": "DOC015"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What are the key functionalities of the Virtual Company Dossier (VCD) as described in the documents?",
+        "source_document": "DOC016"
+    },
+    {
+        "query_id": "Q002",
+        "query": "How does the VCD implementation ensure compliance with European procurement directives?",
+        "source_document": "DOC016"
+    },
+    {
+        "query_id": "Q003",
+        "query": "What requirements are specified for the pre-VCD mapping tool to be effective?",
+        "source_document": "DOC016"
+    },
+    {
+        "query_id": "Q004",
+        "query": "What types of data are included in a VCD package and what is their significance?",
+        "source_document": "DOC016"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What challenges are faced in achieving semantic interoperability for VCDs?",
+        "source_document": "DOC016"
+    },
+    {
+        "query_id": "Q006",
+        "query": "How will the VCD support cross-border procurement processes?",
+        "source_document": "DOC016"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What is the role of context-specific data in the VCD system?",
+        "source_document": "DOC016"
+    },
+    {
+        "query_id": "Q008",
+        "query": "What legal frameworks are necessary for national service providers operating VCDs?",
+        "source_document": "DOC016"
+    },
+    {
+        "query_id": "Q009",
+        "query": "What are the expected benefits for stakeholders involved in the VCD system?",
+        "source_document": "DOC016"
+    },
+    {
+        "query_id": "Q010",
+        "query": "How does the VCD address the issue of document handling and storage?",
+        "source_document": "DOC016"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What are the primary features of the Video Searching software?",
+        "source_document": "DOC017"
+    },
+    {
+        "query_id": "Q002",
+        "query": "Who is the intended audience for the requirements document?",
+        "source_document": "DOC017"
+    },
+    {
+        "query_id": "Q003",
+        "query": "What technical requirements must the system meet for operation?",
+        "source_document": "DOC017"
+    },
+    {
+        "query_id": "Q004",
+        "query": "How can users customize their video search results?",
+        "source_document": "DOC017"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What types of user classes are defined in the document?",
+        "source_document": "DOC017"
+    },
+    {
+        "query_id": "Q006",
+        "query": "What safety measures are mentioned for the software?",
+        "source_document": "DOC017"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What is the system's performance requirement regarding query time?",
+        "source_document": "DOC017"
+    },
+    {
+        "query_id": "Q008",
+        "query": "What legal requirements must the Video Searching software comply with?",
+        "source_document": "DOC017"
+    },
+    {
+        "query_id": "Q009",
+        "query": "How will the software handle user interaction with video links?",
+        "source_document": "DOC017"
+    },
+    {
+        "query_id": "Q010",
+        "query": "What are the system's constraints regarding internet use?",
+        "source_document": "DOC017"
+    },
+    {
+        "query_id": "Q001",
+        "query": "What functionalities will be documented in the Functional Requirements Specification (FRS) for the [system name]?",
+        "source_document": "DOC018"
+    },
+    {
+        "query_id": "Q002",
+        "query": "What are the conditions under which undocumented requirements will not be implemented during the Re-Writing phase?",
+        "source_document": "DOC018"
+    },
+    {
+        "query_id": "Q003",
+        "query": "What is the purpose of the scope definition in the project's functional requirements?",
+        "source_document": "DOC018"
+    },
+    {
+        "query_id": "Q004",
+        "query": "What user privileges are required to add/create a new user in the system?",
+        "source_document": "DOC018"
+    },
+    {
+        "query_id": "Q005",
+        "query": "What error messages will the system display when adding a new user?",
+        "source_document": "DOC018"
+    },
+    {
+        "query_id": "Q006",
+        "query": "How will new users inherit role settings when added from a template?",
+        "source_document": "DOC018"
+    },
+    {
+        "query_id": "Q007",
+        "query": "What logging requirements must the system meet for maintainability?",
+        "source_document": "DOC018"
+    },
+    {
+        "query_id": "Q008",
+        "query": "What help functionality will be provided to users via the online Help system?",
+        "source_document": "DOC018"
+    },
+    {
+        "query_id": "Q009",
+        "query": "What standards must the Development Team follow when coding?",
+        "source_document": "DOC018"
+    },
+    {
+        "query_id": "Q010",
+        "query": "What HIPAA compliance capabilities must the system retain?",
+        "source_document": "DOC018"
+    }
+]
